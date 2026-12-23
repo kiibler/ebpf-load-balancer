@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="center">
+        <div class="card">
+        {% for info in infos %}
+            <p>{{ info.label }}</p>
+            <code>{{ info.value }}</code>
+        {% endfor %}
+        </div>
+    </div>
+{% endblock %}

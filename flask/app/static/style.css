@@ -1,0 +1,49 @@
+:root {
+    --bg-dark: hsl(228 79% 2%);
+    --bg-light: hsl(220 35% 10%);
+    --text: hsl(220 100% 98%);
+    --highlight: hsl(220 20% 42%);
+    --border: hsl(220 26% 31%);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text);
+    font-family: system-ui;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.card {
+    align-items: center;
+    background-color: var(--bg-light);
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 1rem;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+code {
+    background-color: var(--highlight);
+    height: fit-content;
+    justify-self: end;
+    max-width: fit-content;
+    padding: 0 0.25rem;
+}
+
+p {
+    padding: 0.5rem;
+    margin: 0;
+}
