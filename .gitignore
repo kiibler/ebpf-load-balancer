@@ -1,0 +1,9 @@
+*.o
+*.skel.h
+lb_cli
+vmlinux.h
+
+__pycache__/
+.venv/
+
+compile_flags.txt
